@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B AI4S / 生物医药数据 · 周雯简历</title>
+<style>
+@page { size: A4; margin: 12mm; }
+* { box-sizing: border-box; }
+body {
+  font-family: "SimHei", "Microsoft YaHei", Arial, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.38;
+  color: #1a1a1a;
+  max-width: 186mm;
+  margin: 0 auto;
+  padding: 4mm 0;
+}
+h1 { font-size: 21pt; color: #0A0AFF; margin: 0 0 1mm; letter-spacing: 1px; }
+h2 {
+  font-size: 12pt;
+  color: #0A0AFF;
+  border-bottom: 1.2px solid #0A0AFF;
+  padding-bottom: 1mm;
+  margin: 4mm 0 2mm;
+}
+h3 { font-size: 11pt; color: #111; margin: 2.5mm 0 1mm; }
+p { margin: 0.5mm 0; }
+ul { margin: 0 0 2mm; padding-left: 5mm; }
+li { margin-bottom: 0.8mm; break-inside: avoid; }
+a { color: #0A0AFF; text-decoration: none; }
+strong { color: #111; }
+code { font-family: Consolas, monospace; font-size: 9.5pt; background: #f4f4f4; padding: 0 1px; }
+.contact { color: #333; font-size: 9.5pt; margin-bottom: 2mm; }
+hr { border: none; border-top: 1px solid #ddd; margin: 3mm 0; }
+@media print {
+  body { padding: 0; max-width: none; }
+  a { color: #0A0AFF; }
+  h2 { break-after: avoid; }
+  h3 { break-after: avoid; }
+}
+</style>
+</head>
+<body>
+<h1>周雯</h1>
+<p><strong>AI4S / 生物医药科学数据实习生</strong></p>
+<p>GitHub：https://github.com/jianghuaa ｜ 可线下 / 远程 ｜ 联系方式见投递版</p>
+<h2>教育背景</h2>
+<ul>
+<li><strong>华东理工大学 · 化学与分子工程学院</strong>｜生物与医药（硕士在读）｜2026.09–2029.06</li>
+<li>研究方向：有机室温磷光（RTP）/ 圆偏振发光（CPL）光功能材料，马骧课题组</li>
+<li><strong>河南医药大学 · 医学工程学院</strong>｜医学信息工程（本科）｜2022.09–2026.06</li>
+<li>GPA 3.37（专业前 5%）；CET-4 556 / CET-6 446</li>
+<li>主修：数据结构与算法、数据库技术、Python、人工智能导论、数字信号处理</li>
+</ul>
+<h2>核心项目</h2>
+<h3>RTP-Master 领域数据库与检索平台</h3>
+<ul>
+<li>设计 SQLite 四表结构（分子 / 样品 / 测量 / 文献），138 条结构化记录，含受控词表与 <code>v_ml_ready</code> 查询视图</li>
+<li>用 Python 从 PDF 抽取磷光数值、溶剂 / 浓度 / 温度等条件，完成数据清洗、单位规整与入库</li>
+<li>Zotero 300 条文献标签由 258 收敛为 42 个六维标签；输出 HTML 文献浏览器，支持按条件筛选</li>
+<li>证据：<code>E:\Grad\RTP_Master\schema.sql</code>、<code>rtp_master.db</code></li>
+</ul>
+<h3>DMFsplit-XGBoost 全链路复现与稳健性评估</h3>
+<ul>
+<li>内部测试 R²=0.826、MAE=0.388；外部 40 个新分子 R²=0.6445</li>
+<li>7 个模型横比 XGBoost 第一；SHAP 关键特征与论文结论吻合</li>
+<li>300 次随机种子复跑 R²=0.625±0.060，量化数据划分带来的波动</li>
+<li>另完成 FLAME / FluoDB、D4CMPP2、DeepMPP 等 5 个开源仓库复现与评估</li>
+</ul>
+<h3>AI4S-Chem-Data-Agent（LLM 工具调用）</h3>
+<ul>
+<li>LangChain + 智谱 GLM + Tavily，实现本地 Markdown 读取、CSV 关键词检索、联网搜索 4 个工具</li>
+<li>支持多轮对话（最近 10 轮）与结构化 Prompt；个人仓库约 113 行</li>
+<li>GitHub：https://github.com/jianghuaa/AI4S-Chem-Data-Agent</li>
+</ul>
+<h3>稀溶液单组分 RTP 综述</h3>
+<ul>
+<li>完成约 1.1 万字综述，引言引用 44 篇文献，绘制 10+ 张机理与数据插图</li>
+<li>建立文献 → 数据 → 构效关系分析的完整工作链</li>
+</ul>
+<h2>科研经历</h2>
+<ul>
+<li><strong>河南医药大学纳米生物传感实验室</strong>｜核心成员｜2023.09–2025.09</li>
+<li>GO@MXene 复合材料污水处理研究；一篇 SCI 一作大修阶段，两篇 SCI 四作</li>
+<li>独立完成实验设计、吸附动力学拟合、数据可视化与论文撰写</li>
+</ul>
+<h2>技能</h2>
+<ul>
+<li>Python、RDKit、SQLite / MySQL、Pandas、scikit-learn、XGBoost、SHAP、Matplotlib</li>
+<li>LangChain、Tool Calling、Prompt 设计、Git、Docker、Zotero 数据管道</li>
+</ul>
+<h2>奖项</h2>
+<ul>
+<li>2024 全国大学生数学建模竞赛河南省赛二等奖（队长，负责代码编写）</li>
+<li>2024“挑战杯”创新创业大赛河南省赛铜奖</li>
+<li>2024 全国大学生数学竞赛（非数学类）河南省初赛三等奖</li>
+</ul>
+</body>
+</html>
